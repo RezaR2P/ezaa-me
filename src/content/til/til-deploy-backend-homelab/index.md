@@ -11,7 +11,7 @@ tags:
     "tailscale",
     "github-actions",
   ]
-draft: true
+draft: false
 author: "Reza Ramdan Permana"
 ---
 
